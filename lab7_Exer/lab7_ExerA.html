@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+
+<body>
+
+    <!-- SIDE NAVIGATION -->
+    <nav class="side-nav">
+        <h2>EcoKampus</h2>
+        <a href="#home">Home</a>
+        <a href="#activities">Activities</a>
+        <a href="#registration">Registration</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HOME SECTION -->
+        <section id="home">
+
+            <div class="banner">
+                <img src="banner.jpg" alt="EcoKampus Volunteer Day">
+                <div class="banner-text">
+                    <h1>EcoKampus Volunteer Day</h1>
+                    <p>Small Actions, Big Changes</p>
+                    <a href="#registration" class="banner-button">
+                        Join Us Now
+                    </a>
+                </div>
+            </div>
+
+            <div class="intro">
+                <h2>Welcome to EcoKampus!</h2>
+                <p>
+                    Join us in making our campus and environment cleaner,
+                    greener and more sustainable. Together, we can make
+                    a positive difference through simple volunteer activities.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- ACTIVITIES SECTION -->
+        <section id="activities">
+
+            <h2>Our Activities</h2>
+            <p class="section-description">
+                Explore the activities prepared for our volunteers.
+            </p>
+
+            <div class="slideshow">
+
+                <div class="slide active">
+                    <img src="photo1.jpg" alt="Beach Cleanup Activity">
+                    <div class="slide-caption">Beach Cleanup</div>
+                </div>
+
+                <div class="slide">
+                    <img src="photo2.jpg" alt="Tree Planting Activity">
+                    <div class="slide-caption">Tree Planting</div>
+                </div>
+
+                <div class="slide">
+                    <img src="photo3.jpg" alt="Recycling Activity">
+                    <div class="slide-caption">Recycling Booth</div>
+                </div>
+
+                <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+                <button class="next" onclick="changeSlide(1)">&#10095;</button>
+
+            </div>
+
+            <div class="dots">
+                <span class="dot active-dot" onclick="currentSlide(0)"></span>
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+            </div>
+
+        </section>
+
+        <!-- REGISTRATION SECTION -->
+        <section id="registration">
+
+            <h2>Volunteer Registration</h2>
+
+            <p>
+                Every volunteer brings us one step closer to a greener
+                environment. Track your participation below!
+            </p>
+
+            <div class="progress-container">
+
+                <h3>Volunteer Participation Progress</h3>
+
+                <div class="progress-background">
+                    <div id="bar">0%</div>
+                </div>
+
+                <p id="progress-message">
+                    You have not joined any activity yet.
+                </p>
+
+                <div class="progress-buttons">
+                    <button id="join">Join Activity</button>
+                    <button id="reset">Reset</button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FAQ SECTION -->
+        <section id="faq">
+
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-container">
+
+                <button class="collapsible">
+                    1. Who can participate?
+                    <span>+</span>
+                </button>
+
+                <div class="content">
+                    <p>
+                        All university students and staff are welcome
+                        to participate in EcoKampus Volunteer Day.
+                    </p>
+                </div>
+
+                <button class="collapsible">
+                    2. Do I need to bring my own equipment?
+                    <span>+</span>
+                </button>
+
+                <div class="content">
+                    <p>
+                        Basic equipment will be provided during
+                        the volunteer activities.
+                    </p>
+                </div>
+
+                <button class="collapsible">
+                    3. Can I join more than one activity?
+                    <span>+</span>
+                </button>
+
+                <div class="content">
+                    <p>
+                        Yes! Volunteers are encouraged to participate
+                        in multiple activities.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>&copy; 2026 EcoKampus Volunteer Day.</p>
+            <p>Let's make our environment greener!</p>
+        </footer>
+
+    </main>
+
+    <script src="lab7_ExerA.js"></script>
+
+</body>
+</html>
