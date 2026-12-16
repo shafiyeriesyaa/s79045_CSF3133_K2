@@ -1,0 +1,66 @@
+/* ==================== GLOBAL BRAND VARIABLES ==================== */
+:root {
+  --ft-primary: #1d4ed8;
+  --ft-dark-navy: #0b192c;
+  --ft-teal-accent: #0ea5e9;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #1e293b;
+}
+
+/* ==================== HERO SECTION ==================== */
+.hero-section {
+  min-height: 82vh;
+  background: linear-gradient(135deg, #091526 0%, #102a4c 55%, #164e63 100%);
+  position: relative;
+}
+
+.hero-illustration {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(8px);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  transition: transform 0.25s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-4px);
+}
+
+/* ==================== FEATURE & SERVICE CARDS ==================== */
+.icon-box {
+  width: 60px;
+  height: 60px;
+  border-radius: 14px;
+  background-color: rgba(13, 110, 253, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-card,
+.service-item .card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  border-radius: 14px;
+}
+
+.feature-card:hover,
+.service-item .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.1) !important;
+}
+
+/* ==================== NAVBAR ACTIVE STATE ==================== */
+.navbar .nav-link.active {
+  color: var(--ft-primary) !important;
+}
